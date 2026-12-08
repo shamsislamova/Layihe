@@ -10,12 +10,7 @@ public interface IProductService
         decimal price,
         int categoryId);
 
-    void UpdateProduct(
-        int id,
-        string name,
-        int count,
-        decimal price,
-        int categoryId);
+    void UpdateProduct(int id, string name,int count,decimal price);
 
     void DeleteProductById(int id);
 

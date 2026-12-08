@@ -8,6 +8,8 @@ public interface ICategoryService
 
     void UpdateCategory(int id, string name);
 
+    bool HasProducts(int categoryId);
+
     void DeleteCategoryById(int id);
 
     Category GetCategoryById(int id);

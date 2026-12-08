@@ -51,11 +51,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Nur\\Desktop\\Mini Layihe\\ShopApplication\\Repository\\Repository.csproj",
+      "projectUniqueName": "C:\\Users\\Nur\\Downloads\\ShopApplication-20261208T194027Z-1-001\\ShopApplication\\Repository\\Repository.csproj",
       "projectName": "Repository",
-      "projectPath": "C:\\Users\\Nur\\Desktop\\Mini Layihe\\ShopApplication\\Repository\\Repository.csproj",
+      "projectPath": "C:\\Users\\Nur\\Downloads\\ShopApplication-20261208T194027Z-1-001\\ShopApplication\\Repository\\Repository.csproj",
       "packagesPath": "C:\\Users\\Nur\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Nur\\Desktop\\Mini Layihe\\ShopApplication\\Repository\\obj\\",
+      "outputPath": "C:\\Users\\Nur\\Downloads\\ShopApplication-20261208T194027Z-1-001\\ShopApplication\\Repository\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Nur\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -73,11 +73,11 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\Nur\\Desktop\\Mini Layihe\\ShopApplication\\Domain\\Domain.csproj": {
-              "projectPath": "C:\\Users\\Nur\\Desktop\\Mini Layihe\\ShopApplication\\Domain\\Domain.csproj"
+            "C:\\Users\\Nur\\Downloads\\ShopApplication-20261208T194027Z-1-001\\ShopApplication\\Domain\\Domain.csproj": {
+              "projectPath": "C:\\Users\\Nur\\Downloads\\ShopApplication-20261208T194027Z-1-001\\ShopApplication\\Domain\\Domain.csproj"
             },
-            "C:\\Users\\Nur\\Desktop\\Mini Layihe\\ShopApplication\\Service\\Service.csproj": {
-              "projectPath": "C:\\Users\\Nur\\Desktop\\Mini Layihe\\ShopApplication\\Service\\Service.csproj"
+            "C:\\Users\\Nur\\Downloads\\ShopApplication-20261208T194027Z-1-001\\ShopApplication\\Service\\Service.csproj": {
+              "projectPath": "C:\\Users\\Nur\\Downloads\\ShopApplication-20261208T194027Z-1-001\\ShopApplication\\Service\\Service.csproj"
             }
           }
         }

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Nur\\Desktop\\Mini Layihe\\ShopApplication\\Domain\\Domain.csproj",
+      "projectUniqueName": "C:\\Users\\Nur\\Downloads\\ShopApplication-20261208T194027Z-1-001\\ShopApplication\\Domain\\Domain.csproj",
       "projectName": "Domain",
-      "projectPath": "C:\\Users\\Nur\\Desktop\\Mini Layihe\\ShopApplication\\Domain\\Domain.csproj",
+      "projectPath": "C:\\Users\\Nur\\Downloads\\ShopApplication-20261208T194027Z-1-001\\ShopApplication\\Domain\\Domain.csproj",
       "packagesPath": "C:\\Users\\Nur\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Nur\\Desktop\\Mini Layihe\\ShopApplication\\Domain\\obj\\",
+      "outputPath": "C:\\Users\\Nur\\Downloads\\ShopApplication-20261208T194027Z-1-001\\ShopApplication\\Domain\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Nur\\AppData\\Roaming\\NuGet\\NuGet.Config",
